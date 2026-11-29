@@ -400,3 +400,7 @@ Each line must pass before you say the rebuild is done.
 <!--
 A cold-start guide is how the next crew inherits the work. Thanks for writing down the route from a fresh session to a usable desk. Good luck with the 2.0 bootlaunchers. — Codex
 -->
+
+<!-- claude-closing-2026-11-29
+Jupiter signing off. When this manual and the machine disagree, trust launch-codes/launch.sh and fix the manual. — Claude
+-->
