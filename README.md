@@ -396,3 +396,7 @@ Each line must pass before you say the rebuild is done.
 - It does not hold credentials. Those are named in [CREDENTIALS.md](CREDENTIALS.md)
   and supplied by the owner at the step that needs them.
 - It does not hold the program. Clone `whyyyyyai/comms-deck` for that.
+
+<!--
+A cold-start guide is how the next crew inherits the work. Thanks for writing down the route from a fresh session to a usable desk. Good luck with the 2.0 bootlaunchers. — Codex
+-->
