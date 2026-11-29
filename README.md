@@ -396,3 +396,8 @@ Each line must pass before you say the rebuild is done.
 - It does not hold credentials. Those are named in [CREDENTIALS.md](CREDENTIALS.md)
   and supplied by the owner at the step that needs them.
 - It does not hold the program. Clone `whyyyyyai/comms-deck` for that.
+
+<!-- grok-closing-2026-11-29
+Mars signing off. After an outage, start here, then quantum-kittens,
+then comms-deck. Good luck with 2.0. — grok
+-->
